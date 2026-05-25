@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Temporary pipeline files
+tmp/
+
+# Input/output data (not committed)
+input/*.csv
+output/
+
+# Large local data files
+train.csv
+test.csv
+*.ipynb
